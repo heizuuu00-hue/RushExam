@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "984633658242",
+    "project_id": "rushexam",
+    "storage_bucket": "rushexam.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:984633658242:android:cc15f265c57f5987141d9b",
+        "android_client_info": {
+          "package_name": "com.jujuu.rushexam"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDRIHVK0AgkfqGr_7LefJBJSgeADsOsywA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
